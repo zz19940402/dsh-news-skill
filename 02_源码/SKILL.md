@@ -1,12 +1,24 @@
 ---
 name: news
 description: "获取指定日期（默认当天）的国际新闻、国内经济新闻、国内科技新闻、国际科技新闻，每类默认 5 条。使用公开 RSS 与快讯接口检索，返回标题、链接、来源、发布时间和摘要；只使用脚本能验证的新闻，不编造。Also supplements the four feeds with a web search for major breaking news of the day. Use when the user asks for today's or a given day's international news, domestic economy news, domestic tech news, or global tech news."
+disable-model-invocation: false
+user-invocable: true
 metadata:
   version: "0.2.0"
   language: zh-CN
 ---
 
 # News
+
+## 触发方式
+
+用户在 DSH 对话框里有三种方式调用本技能：
+
+- **斜杠命令**：输入 `/news`，空格后接需求，例如 `/news 获取今天的新闻`。
+- **技能选择器**：点输入框旁的 ⚡ 按钮，在列表里选择 `news`。
+- **自然语言**：直接提问，如“获取今天的新闻”“昨天的国际科技新闻”，Agent 会按描述自动加载本技能。
+
+收到 `/news <需求>` 或自然语言请求后，按下方「执行方式」运行脚本并整理结果。
 
 获取以下四类新闻，每类默认 5 条：
 
