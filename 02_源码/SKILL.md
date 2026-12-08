@@ -1,6 +1,6 @@
 ---
 name: news
-description: "获取指定日期（默认当天）的国际新闻、国内经济新闻、国内科技新闻、国际科技新闻，每类默认 5 条。使用公开 RSS 与快讯接口检索，返回标题、链接、来源、发布时间和摘要；只使用脚本能验证的新闻，不编造。Also supplements the four feeds with a web search for major breaking news of the day. Use when the user asks for today's or a given day's international news, domestic economy news, domestic tech news, or global tech news."
+description: "新闻简报技能：抓取当天或指定日期的国际经济、国内经济、国内科技、国际科技四类新闻，每类 5 条，返回标题、来源、时间与原链接；只采用可验证条目，不编造。Use when the user asks for today's or a given day's news, economy, or tech briefing."
 disable-model-invocation: false
 user-invocable: true
 metadata:
