@@ -1,6 +1,6 @@
 ---
 name: news
-description: "新闻简报技能：抓取当天或指定日期的国际经济、国内经济、国内科技、国际科技四类新闻，每类 5 条，返回标题、来源、时间与原链接；只采用可验证条目，不编造。Use when the user asks for today's or a given day's news, economy, or tech briefing."
+description: "新闻简报技能：抓取当天或指定日期的国际经济、国内经济、国内科技、国际科技四类新闻，每类 5 条；另用联网搜索兜底当天重大新闻。每条给标题、来源、时间与原链接，只采可验证条目，不编造。Use when the user asks for today's or a given day's news, economy, or tech briefing."
 disable-model-invocation: false
 user-invocable: true
 metadata:
